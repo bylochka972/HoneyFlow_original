@@ -1,0 +1,11 @@
+Copyright (c) 2026 Gi7H!B_M9N (bylochka972). All rights reserved.
+
+This software is provided for viewing purposes only. You may not copy,
+modify, redistribute, or use this code or its assets in whole or in part
+without explicit permission from the author.
+
+DISCLAIMER:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES, BUGS, DATA LOSS, OR OTHER LIABILITY ARISING FROM THE USE OF
+OR INABILITY TO USE THIS SOFTWARE.
